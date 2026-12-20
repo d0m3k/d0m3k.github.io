@@ -16,7 +16,7 @@
 <body>
     {{ if not .IsHome }}
     <header class="site-header">
-        <a class="site-home" href="{{ "/" | relURL }}">← dom3k.pl</a>
+        <a class="site-home" href="{{ "/" | relURL }}">dom3k.pl</a>
         <nav class="site-nav">
             {{ range .Site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
         </nav>
